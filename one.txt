@@ -1,6 +1,2 @@
 one
 Hello
-
-Another Feature
-
-Hidden Feature
